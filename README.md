@@ -2,6 +2,8 @@
 
 I build tools around AI agents and local models: first for my own machines, then in public.
 
+<sub>Questions or ideas? Open an issue in any of my repos.</sub>
+
 ## Teseo - Browser Agent
 
 [Teseo](https://github.com/aseth0/teseo-browser-agent) is a Chrome extension that puts an LLM chat next to every page.
@@ -18,7 +20,3 @@ in the cloud or on your machine.
 ## What I work with
 
 TypeScript · Python · Bash · C · Docker · Kubernetes · Linux · vLLM · Ollama
-
-## Contact
-
-Open an issue in any of my repos.
